@@ -1,0 +1,15 @@
+<header class="header">
+    <div class="left-box">
+        <i class="ri-menu-fold-line menu-btn" (click)="layoutService.toggleSidebar()"></i>
+        <!-- <h3>Nexus Pro</h3> -->
+    </div>
+    <div class="search-container">
+        <i class="ri-search-line search-icon"></i>
+        <input type="text" class="search-input" placeholder="Search...">
+    </div>
+    <div class="header-actions">
+        <button (click)="layoutService.toggleTheme()">
+            <i [class]="(layoutService.isDarkMode$ | async) ? 'ri-sun-line' : 'ri-moon-line'"></i>
+        </button>
+    </div>
+</header>

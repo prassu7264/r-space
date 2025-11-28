@@ -1,1 +1,39 @@
-/* You can add global styles to this file, and also import other style files */
+/* --- Variables --- */
+:root {
+    --bg-body: #FAFAFA;
+    --surface: #FFFFFF;
+    --text-main: #111827;
+    --text-muted: #6B7280;
+    --border: #E5E7EB;
+    --primary: #111827;
+    --accent: #3B82F6;
+    --sidebar-w: 260px;
+    --sidebar-mini: 90px;
+    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Mode Variables */
+body.dark-mode {
+    --bg-body: #09090b;
+    --surface: #18181b;
+    --text-main: #FFFFFF;
+    --text-muted: #A1A1AA;
+    --border: #27272A;
+    --primary: #FFFFFF;
+}
+
+/* --- Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-body);
+    color: var(--text-main);
+    height: 100vh;
+    overflow: hidden;
+    transition: background 0.3s, color 0.3s;
+}
